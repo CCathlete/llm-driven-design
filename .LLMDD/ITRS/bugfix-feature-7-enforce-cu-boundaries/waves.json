@@ -1,9 +1,0 @@
-[
-  {
-    "wave": 1,
-    "description": "Phase 2 fix: cu-009 threads prior_written (accumulated earlier-wave writes) through wave_writes/enforce_boundary/run_wave_parallel and adds regression tests. Single wave so the running runner's in-memory code cannot hit the phantom it is fixing; cu-001..008 are already converged and are not re-run.",
-    "cus": [
-      "cu-009"
-    ]
-  }
-]

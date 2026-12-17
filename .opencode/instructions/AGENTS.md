@@ -57,6 +57,7 @@ The LLMDD pipeline is defined in `.LLMDD/prompts/llm-driven-design-sys-prompt.it
 Project-specific knowledge is stored in `.opencode/instructions/`:
 - `memory.md` — persistent session context
 - `architecture.md` — triad, pipeline, constraints, tensor format
+- `.LLMDD/instructions/git.md` — git rules: pull the `.LLMDD` child repo before every commit when it has a remote
 
 ## OpenCode agents
 
@@ -84,13 +85,22 @@ at `~/.config/git/hooks/pre-push`). Only interactive terminal users may push.
 
 ## Commit protocol
 
-Every commit in this repo must be accompanied by a summary of the changes
-tracked in the `~/Repos/llmdd-book` repo:
+`.LLMDD/` is its own git repository — a child repo nested in this one.
+Every `.LLMDD` artifact is committed to the child repo, never to the parent:
 
-1. After committing here, record what changed in the book — typically a new
+1. Before committing any `.LLMDD` artifact, pull the child repo if it has a
+   remote: when `git -C .LLMDD remote` prints a remote, run
+   `git -C .LLMDD pull --rebase` first; with no remote, skip the pull.
+2. Commit `.LLMDD` changes in the child repo: `git -C .LLMDD add <paths>`
+   then `git -C .LLMDD commit -m "<message>"`. Never stage or commit
+   `.LLMDD/` paths in the parent repo.
+3. Commit changes outside `.LLMDD/` in the parent repo with its usual
+   `git add` / `git commit`.
+4. Every commit in either repo must be accompanied by a summary of the
+   changes tracked in the `~/Repos/llmdd-book` repo — typically a new
    subsection under the current-version section of
    `docs/building-llm-driven-design.md` (workspace, skills, features, ITR
-   layout, lessons learned).
-2. Commit the book change separately in `~/Repos/llmdd-book` with a `docs:`
-   message.
-3. Never push from either repo — the Designer pushes.
+   layout, lessons learned). Commit it separately with a `docs:` message:
+   `git -C ~/Repos/llmdd-book add docs/building-llm-driven-design.md`
+   `git -C ~/Repos/llmdd-book commit -m "docs: <summary>"`
+5. Never push from any repo — the Designer pushes.

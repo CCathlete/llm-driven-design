@@ -1,3 +1,0 @@
-# ACCEPTANCE: cu-002
-
-- TJ3 (criterion 15): exercised end-to-end by cu-004 (jar run with the property from a foreign cwd creates the ledger at exactly that path).

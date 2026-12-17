@@ -1,4 +1,0 @@
-# COORDINATES: cu-002
-
-- FILE.hypothesis-engine/src/test/scala/hypothesisengine/ExperimentMappingSpec.scala
-- FILE.hypothesis-engine/src/test/scala/hypothesisengine/CliSpec.scala

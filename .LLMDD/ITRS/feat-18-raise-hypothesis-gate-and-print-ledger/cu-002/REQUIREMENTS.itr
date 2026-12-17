@@ -1,3 +1,0 @@
-# REQUIREMENTS: cu-002
-
-feat-18 Phase 2 criterion 15: the engine reads an explicit ledger path from JVM property `hypothesis-engine.ledger.path` and passes it to `new SqliteLedger(path)`; the default stays `ledger.db` for source runs. No other behaviour changes.

@@ -1,1 +1,0 @@
-python3 .LLMDD/tools/run-waves.py --itr .LLMDD/ITRS/feat-15-orchestrate-hypothesis-experiments --app repo --waves .LLMDD/ITRS/feat-15-orchestrate-hypothesis-experiments/waves.json

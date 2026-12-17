@@ -1,3 +1,0 @@
-# REQUIREMENTS: cu-001
-
-feat-18 Phase 2 criteria 13 and 14 (build portion): declare sbt-assembly, set the main class and a deterministic jar name, and assemble a single self-contained jar carrying every runtime dependency (sqlite-jdbc, circe) plus the ledger-schema.sql resource. The existing ensureLedger wiring MUST remain intact.

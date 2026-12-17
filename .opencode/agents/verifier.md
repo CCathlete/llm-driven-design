@@ -49,7 +49,16 @@ Key rules:
 3. Analyze the issue
 4. Fix the implementation
 5. Update the feedback file with fix details
-6. Commit the fix
+6. Commit the fix (per Commit below)
+
+## Commit
+
+`.LLMDD` artifacts are committed in the `.LLMDD` child repo, never in the
+parent. Before committing any `.LLMDD` artifact, pull the child repo if it
+has a remote (`git -C .LLMDD remote` non-empty →
+`git -C .LLMDD pull --rebase`); only then `git -C .LLMDD add` /
+`git -C .LLMDD commit`. Commit changes outside `.LLMDD/` in the parent repo.
+Never push.
 
 ## E2E Verification
 

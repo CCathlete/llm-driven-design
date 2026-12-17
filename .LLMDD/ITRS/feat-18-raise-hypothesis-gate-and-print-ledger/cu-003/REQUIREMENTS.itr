@@ -1,3 +1,0 @@
-# REQUIREMENTS: cu-003
-
-feat-18 Phase 2 criterion 16: the assembled jar is a release artifact, never tracked. Add one anchored ignore rule beside the existing fat-JAR rules.

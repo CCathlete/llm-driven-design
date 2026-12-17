@@ -1,3 +1,0 @@
-# REQUIREMENTS: cu-004
-
-feat-18 Phase 2 criterion 17 and tests TJ2/TJ3/TJ5: prove the assembled jar runs standalone without sbt, that the ledger-path property is honoured from a foreign cwd, and that the existing engine suites remain green. Verification only u2014 no production code changes.

@@ -406,6 +406,7 @@ COMMIT_MESSAGE=feat(domain): implement Model sealed trait with validation
 - CRITICAL deviations must be reported to DSG before commit
 - The COMMIT_MESSAGE from the feedback is used as the git commit message
 - One commit per **coder task** regardless of CU count
+- `.LLMDD` artifacts are committed in the `.LLMDD` child repo (pull it first if it has a remote); everything else is committed in the parent repo
 
 ---
 
