@@ -42,6 +42,12 @@ Key rules:
 4. Repair cross-CU issues until convergence
 5. Write final verification report
 
+## Scope continuity
+
+Unless the Designer explicitly requests it, do not open a new feature, bug,
+bugfix-feature, or user-story phase. Continue on the existing story/phase and
+update that same spec section until it is implemented.
+
 ## Escalation Pickup
 
 1. Check <app>.feedback/ for files with STATUS=ESCALATION
