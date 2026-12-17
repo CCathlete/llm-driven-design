@@ -83,6 +83,12 @@ standard.
 A global pre-push hook blocks AI assistants from pushing to remote (installed
 at `~/.config/git/hooks/pre-push`). Only interactive terminal users may push.
 
+The Designer pushes the parent with `git push --no-recurse-submodules <remote>
+<branch>`. Parent pushes must not recurse into `.LLMDD`: that repo has only
+`main`, and recursion would try to push it to a branch named after the parent
+branch. Push `.LLMDD` separately with `git -C .LLMDD push origin main` when it
+has a remote. See `.LLMDD/instructions/git.md`.
+
 ## Commit protocol
 
 `.LLMDD/` is its own git repository — a child repo nested in this one.
