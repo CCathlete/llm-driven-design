@@ -89,6 +89,12 @@ The Designer pushes the parent with `git push --no-recurse-submodules <remote>
 branch. Push `.LLMDD` separately with `git -C .LLMDD push origin main` when it
 has a remote. See `.LLMDD/instructions/git.md`.
 
+## Scope rule
+
+Unless the Designer explicitly requests it, Advisor, Coder and Verifier must
+not open a new feature, bug, bugfix, or user-story phase. Continue on the
+existing user story/phase and update that same story until it is implemented.
+
 ## Commit protocol
 
 `.LLMDD/` is its own git repository — a child repo nested in this one.
