@@ -92,8 +92,11 @@ has a remote. See `.LLMDD/instructions/git.md`.
 ## Scope rule
 
 Unless the Designer explicitly requests it, Advisor, Coder and Verifier must
-not open a new feature, bug, bugfix, or user-story phase. Continue on the
-existing user story/phase and update that same story until it is implemented.
+not open a new feature, bug, or user-story phase. Continue on the existing
+user story/phase and update that same story until it is implemented. A bug
+keeps its own specfile as a child of the story where it was found; a fix is a
+story phase inside that parent feature spec and references the bug id(s) it
+resolves. There is no bugfix-feature spec kind.
 
 ## Commit protocol
 

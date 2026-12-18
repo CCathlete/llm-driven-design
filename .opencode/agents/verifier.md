@@ -45,8 +45,10 @@ Key rules:
 ## Scope continuity
 
 Unless the Designer explicitly requests it, do not open a new feature, bug,
-bugfix-feature, or user-story phase. Continue on the existing story/phase and
-update that same spec section until it is implemented.
+or user-story phase. Continue on the existing story/phase and update that
+same spec section until it is implemented. A bug keeps its own specfile as a
+child of the story where it was found; a fix is a story phase inside that
+parent feature spec and references the bug id(s) it resolves.
 
 ## Escalation Pickup
 
